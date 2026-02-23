@@ -1,0 +1,49 @@
+# ===========================
+# Environment / Config Files
+# ===========================
+
+.env
+config.php
+includes/db.php   # If it contains database credentials
+
+# ===========================
+# XAMPP / Server Files
+# ===========================
+
+xampp/
+php_error.log
+error_log
+
+# ===========================
+# Upload Folders (Optional)
+# Ignore user uploaded files
+# ===========================
+
+assets/profile/*
+assets/services/*
+assets/docs/*
+
+# Keep the folders but ignore files inside
+!assets/profile/.gitkeep
+!assets/services/.gitkeep
+!assets/docs/.gitkeep
+
+# ===========================
+# Logs
+# ===========================
+
+*.log
+
+# ===========================
+# OS Files
+# ===========================
+
+Thumbs.db
+.DS_Store
+
+# ===========================
+# IDE Files
+# ===========================
+
+.vscode/
+.idea/
